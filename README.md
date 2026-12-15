@@ -148,3 +148,6 @@ await harness.run("Migrate the database to PostgreSQL");
 We are actively porting advanced components into the native Rust core (`crates/runtime`). If you want to help build the future of reliable agentic infrastructure, see our [CONTRIBUTING.md](CONTRIBUTING.md).
 
 If Harness Kit saved you from a token death spiral, consider giving us a ⭐.
+
+## References
+[insights from industry](https://www.abundanceai.com/#insights)
